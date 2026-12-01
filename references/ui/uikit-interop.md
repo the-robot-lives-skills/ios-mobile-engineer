@@ -278,7 +278,7 @@ class SettingsViewController: UIViewController {
         super.viewDidLoad()
 
         // Create a SwiftUI view
-        let swiftUIView = SettingsPanel(userName: "Keith")
+        let swiftUIView = SettingsPanel(userName: "Alex")
 
         // Wrap it in a hosting controller
         let hostingController = UIHostingController(rootView: swiftUIView)

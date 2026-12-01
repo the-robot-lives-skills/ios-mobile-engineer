@@ -100,7 +100,7 @@ HStack {
 ```html
 <div role="group" aria-label="User profile">
     <img src="avatar.jpg" alt="" />
-    <span>Keith Brings</span>
+    <span>A. Operator</span>
     <span>Admin</span>
 </div>
 ```
@@ -110,12 +110,12 @@ HStack {
 HStack {
     Image("avatar")
     VStack(alignment: .leading) {
-        Text("Keith Brings")
+        Text("A. Operator")
         Text("Admin")
     }
 }
 .accessibilityElement(children: .combine)
-// VoiceOver reads: "Keith Brings, Admin"
+// VoiceOver reads: "A. Operator, Admin"
 
 // Or with a custom label overriding children
 HStack {

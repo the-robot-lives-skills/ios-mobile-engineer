@@ -32,7 +32,7 @@ Xcode is your entire toolchain in one app. There is no equivalent in web develop
 3. Set:
    - **Product Name**: Your app name
    - **Team**: Your Apple Developer account (free tier works for simulator)
-   - **Organization Identifier**: Reverse domain (e.g., `com.noizu`)
+   - **Organization Identifier**: Reverse domain (e.g., `com.example`)
    - **Interface**: SwiftUI
    - **Language**: Swift
    - **Storage**: None (or SwiftData if you need persistence)
